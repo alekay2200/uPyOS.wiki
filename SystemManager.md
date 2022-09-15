@@ -8,7 +8,7 @@ La clase System_Manager del módulo system.py permite generar un gestor del sist
 
 Al crear el sistema intentará conectarse a internet para actualizar el reloj con el tiempo actual. En caso de que el ssid o la contraseña no se proporcionen no intentrá realizar este pas.
 
-#####**ssid [str, None]**
+###### **ssid [str, None]**
 Nombre del punto de acceso al que conectarse.
 **password [str, None]**
 Contraseña para acceder al punto de acceso.
