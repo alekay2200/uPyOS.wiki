@@ -48,10 +48,10 @@ Inicializa la interfaz wifi y se conecta al punto de acceso.
 Devuelve un booleano del estado de la conexión a internet.
 
 ### add_input(input: Input):
-Añade una nueva entrada al sistema, como por ejemplo un boton. Este elemento tiene que ser del tipo Input para que el sistema pueda hacer uso de él. Consulta la documentación para saber más sobre las [entradas](Input.md)
+Añade una nueva entrada al sistema, como por ejemplo un boton. Este elemento tiene que ser del tipo Input para que el sistema pueda hacer uso de él. Consulta la documentación para saber más sobre las [entradas](https://github.com/alekay2200/uPyOS/wiki/Input)
 
 ### add_display(display: Display)
-Añade la pantalla que controlará el sistema. Para más información revisar la clase [Display](Display.md)
+Añade la pantalla que controlará el sistema. Para más información revisar la clase [Display](https://github.com/alekay2200/uPyOS/wiki/Display)
 
 ### get_display() -> [Display, None]
 Devuelve la pantalla actual asignada al sistema, o None si no tiene ninguna asignada.
@@ -72,7 +72,7 @@ Por último se establece el modo, TIMER_ONE_SHOT para dispararlo una vez o TIMER
 Elimina el temporizador si está en uso.
 
 ### add_controller(controller: Controller)
-Añade un controlador al sistema. Ver documentación sobre el [controlador](Controller.md)
+Añade un controlador al sistema. Ver documentación sobre el [controlador](https://github.com/alekay2200/uPyOS/wiki/Controller)
 
 ### change_view(view)
 Si el sistema tiene asignado una pantalla cambia la vista actual.
@@ -121,7 +121,7 @@ else:
 Elimina el cliente MQTT si estaba activo.
 
 ### add_notifier(notifier: Notifier)
-Añade un notificador al sistema. Ver documentación [Notifier](Notifier.md).
+Añade un notificador al sistema. Ver documentación [notificadores](https://github.com/alekay2200/uPyOS/wiki/Notifier).
 
 ### notify()
 Activa todos los notificadores asignados al sistema.
