@@ -11,7 +11,7 @@ Bienvenido a la wiki oficial de uPyOS. Aquí encontrarás la documentación sobr
 - [uThreading](https://github.com/alekay2200/uPyOS/wiki/uThreading)
 
 ### Dispositivos soportados
-- ESP32
+- ESP32 (Probado con la versión de 16MB de memoria interna).
 
 ### Diagrama de clases
 
