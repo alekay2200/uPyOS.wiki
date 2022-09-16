@@ -32,7 +32,7 @@ Devuelve el tiempo actual como una tupla de 8 elementos, teniendo en cuenta el d
 (año, mes, dia, horas, minutos, segundos, dia de la semana [0,6], dia del año [1,365]).
 Para el día de la semana, el 0 se corresponde con lunes y el 6 con domingo.
 
-### get_unix_timestamp() -> int
+### get_unix_timestamp() -> int
 Devuelve el tiempo de segundos pasados desde el 1 de enero de 1970 aplicando el desfase por la zona horaria.
 
 ### get_data() -> Dict[int, Any]
