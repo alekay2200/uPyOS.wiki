@@ -3,7 +3,7 @@
 
 Implementación de alto nivel para generar hebras en MicroPython.
 
-### Thread(sys: System_Manager, function: Function, stop_function: [Function, None], t: ONE_SHOT | INFINITY, *args)
+### Thread(sys: System_Manager, function: Function, stop_function: [Function, None], t: ONE_SHOT | INFINITY, *args)
 
 ###### sys
 Sistema al que esta asignada la hebra, aunque no es necesario. Se pueden utilizar hebras sin estar asignadas a un sistema (None).
