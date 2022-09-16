@@ -18,7 +18,7 @@ Conjunto de señales que puede recibir.
 ### *arrive_signal(signal: int)*
 Función para controlar las señales que recibe la vista.
 
-### refresh()
+### refresh()
 Redibuja los iconos que necesiten actualizarse.
 
 ### get_display() -> Display
