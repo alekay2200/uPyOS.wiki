@@ -17,7 +17,7 @@ Devuelve el conjunto de señales que puede recibir.
 ### set_sys_manager(sys: System_Manager)
 Se asigna un sistema al controlador.
 
-## Ejemplo implementación de controlador.
+## Ejemplo implementación de controlador.
 
 ```python
 from controller.abstract_controller import Controller
