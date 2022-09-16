@@ -33,7 +33,7 @@ colors.YELLOW = st7789.YELLOW
 colors.WHITE = st7789.WHITE
 ```
 
-## Fonts
+## Fonts
 Se definen 4 tipos diferentes de fuentes. Al igual que los colores se deben de asignar un valor a todas.
 Las fuentes son tuplas de 2 elementos. El primero es la fuente a utilizar, que dependiendo de cada pantalla puede estar contenida en un archivo diferente. El segundo es una tupla que indica el tamaño de cada caracter --> (ancho, alto).
 
@@ -59,7 +59,7 @@ fonts.FONT3 = (font3, (16,16))
 fonts.FONT4 = (font4, (16,32))
 ```
 
-## Display (Abstract)
+## Display (Abstract)
 
 ### Display(colors: Colors, fonts: Fonts)
 El constructor recibe las clases colores y fuentes a utilizar.
